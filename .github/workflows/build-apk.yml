@@ -33,3 +33,4 @@ jobs:
         with:
           name: Waste2Worth-APK
           path: "**/build/app/outputs/flutter-apk/app-release.apk"
+ 
